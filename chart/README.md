@@ -137,7 +137,7 @@ helm upgrade yeti . -n cti \
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://registry-1.docker.io/cloudpirates | redis | 0.40.* |
+| oci://registry-1.docker.io/cloudpirates | redis | 0.42.* |
 
 ## Values
 
