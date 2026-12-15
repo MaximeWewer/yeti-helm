@@ -2,8 +2,8 @@ apiVersion: v2
 name: yeti
 description: Yeti (threat intelligence platform)
 type: application
-version: 2.13.1-30-11-2026
-appVersion: "2.13.1"
+version: 2.14.0-15-12-2026
+appVersion: "2.14.0"
 home: https://yeti-platform.io/
 sources:
   - https://github.com/yeti-platform/yeti
